@@ -1,0 +1,701 @@
+/* ==========================================================================
+   dark-2026 -- Obsidian
+   Matches the Neovim colorscheme: https://github.com/dark-2026-theme/nvim
+   Ported from VS Code's Dark Modern 2026 palette.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Base palette
+   --------------------------------------------------------------------------
+   bg         #121314  editor
+   bg_alt     #191a1b  sidebar / status / inactive tabs
+   bg_menu    #202122  menu / modal / code blocks
+   bg_line    #242526  hover / current line
+   bg_select  #276782  selection
+   bg_match   #1e4252  search matches
+   fg         #bbbebf  default text
+   accent     #3994bc  interactive / focus
+   -------------------------------------------------------------------------- */
+
+body.theme-dark {
+  /* Backgrounds */
+  --background-primary: #121314;
+  --background-primary-alt: #191a1b;
+  --background-secondary: #191a1b;
+  --background-secondary-alt: #202122;
+  --background-modifier-border: #2a2b2c;
+  --background-modifier-border-hover: #333536;
+  --background-modifier-border-focus: #3994bc;
+  --background-modifier-form-field: #202122;
+  --background-modifier-form-field-highlighted: #242526;
+  --background-modifier-success: #1b3a1b;
+  --background-modifier-error: #3a1b1b;
+  --background-modifier-error-hover: #4a2222;
+  --background-modifier-cover: #121314;
+  --background-modifier-message: #202122;
+  --background-modifier-hover: #242526;
+  --background-modifier-active: #242526;
+  --background-modifier-selected: #1e4252;
+  --background-modifier-accent: #3994bc;
+
+  /* Text */
+  --text-normal: #bbbebf;
+  --text-muted: #8c8c8c;
+  --text-faint: #555555;
+  --text-on-accent: #121314;
+  --text-on-accent-inverted: #bbbebf;
+  --text-error: #f44747;
+  --text-warning: #cd9731;
+  --text-success: #7ee787;
+  --text-highlight-bg: #1e4252;
+  --text-highlight-bg-active: #276782;
+  --text-selection: #276782;
+  --text-accent: #48a0c7;
+  --text-accent-hover: #79c0ff;
+
+  /* Interactive / accent */
+  --interactive-normal: #202122;
+  --interactive-hover: #242526;
+  --interactive-accent: #3994bc;
+  --interactive-accent-hover: #48a0c7;
+  --interactive-success: #7ee787;
+
+  /* Accent (Obsidian 1.x HSL triplets) */
+  --accent-h: 201;
+  --accent-s: 54%;
+  --accent-l: 48%;
+  --color-accent: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+  --color-accent-1: #48a0c7;
+  --color-accent-2: #79c0ff;
+  --color-accent-3: #297aa0;
+
+  /* UI chrome */
+  --titlebar-background: #191a1b;
+  --titlebar-background-focused: #121314;
+  --titlebar-text: #bfbfbf;
+  --tab-text-color: #8c8c8c;
+  --tab-text-color-focused: #bfbfbf;
+  --tab-text-color-focused-active: #bbbebf;
+  --tab-outline-color: #2a2b2c;
+  --tab-bar-background: #191a1b;
+  --tab-bar-border-color: #2a2b2c;
+  --tab-background: #191a1b;
+  --tab-background-active: #121314;
+
+  --ribbon-background: #191a1b;
+  --ribbon-background-collapsed: #191a1b;
+
+  --nav-item-background: transparent;
+  --nav-item-background-hover: #242526;
+  --nav-item-background-active: #242526;
+  --nav-item-color: #8c8c8c;
+  --nav-item-color-hover: #bbbebf;
+  --nav-item-color-active: #bbbebf;
+  --nav-item-color-highlighted: #bbbebf;
+  --nav-item-background-selected: #1e4252;
+  --nav-indentation-guide-color: #2a2b2c;
+
+  --prompt-background: #202122;
+  --suggestion-bg: #202122;
+  --suggestion-hover: #242526;
+  --suggestion-selected: #1e4252;
+
+  --scrollbar-bg: transparent;
+  --scrollbar-thumb-bg: #333536;
+  --scrollbar-active-thumb-bg: #555555;
+
+  --indentation-guide: var(--indentation-guide-color);
+  --indentation-guide-color: #2a2b2c;
+  --indentation-guide-color-active: #555555;
+
+  /* Headings */
+  --h1-color: #d2a8ff;
+  --h2-color: #4ec9b0;
+  --h3-color: #79c0ff;
+  --h4-color: #ffa657;
+  --h5-color: #48a0c7;
+  --h6-color: #8c8c8c;
+
+  /* Code */
+  --code-background: #202122;
+  --code-normal: #bbbebf;
+  --code-comment: #8b949e;
+  --code-keyword: #ff7b72;
+  --code-string: #a5d6ff;
+  --code-number: #79c0ff;
+  --code-tag: #7ee787;
+  --code-operator: #ff7b72;
+  --code-property: #79c0ff;
+  --code-function: #d2a8ff;
+  --code-punctuation: #bbbebf;
+  --code-variable: #bbbebf;
+  --code-type: #4ec9b0;
+
+  --inline-code-color: #a5d6ff;
+  --inline-code-background: #202122;
+  --inline-code-normal-size: 0.9em;
+  --code-size: var(--font-ui-small);
+
+  /* Links & tags */
+  --link-color: #48a0c7;
+  --link-color-hover: #79c0ff;
+  --link-external-color: #48a0c7;
+  --link-external-color-hover: #79c0ff;
+  --link-unresolved-color: #cd9731;
+  --link-unresolved-color-hover: #ffa657;
+  --tag-color: #ffa657;
+  --tag-background: rgba(57, 148, 188, 0.15);
+  --tag-background-hover: rgba(57, 148, 188, 0.3);
+
+  /* Blockquotes */
+  --blockquote-border-color: #333536;
+  --blockquote-color: #8c8c8c;
+
+  /* Checkboxes */
+  --checkbox-color: #3994bc;
+  --checkbox-color-hover: #48a0c7;
+  --checkbox-border-color: #333536;
+  --checkbox-border-color-hover: #555555;
+  --checklist-done-color: #8c8c8c;
+
+  /* Tables */
+  --table-header-background: #191a1b;
+  --table-header-color: #bbbebf;
+  --table-row-background-hover: #242526;
+  --table-row-alt-background: #191a1b;
+  --table-border-color: #2a2b2c;
+
+  /* Search */
+  --search-cancel-color: #f44747;
+  --search-icon-color: #8c8c8c;
+
+  /* Metadata / frontmatter */
+  --metadata-label-text-color: #4ec9b0;
+  --metadata-value-text-color: #bbbebf;
+  --metadata-input-background: #202122;
+  --metadata-input-border-color: transparent;
+  --metadata-property-background: #202122;
+
+  /* Graph */
+  --graph-line: #2a2b2c;
+  --graph-node: #bbbebf;
+  --graph-node-unresolved: #cd9731;
+  --graph-node-tag: #ffa657;
+  --graph-node-attachment: #48a0c7;
+  --graph-node-focused: #79c0ff;
+  --graph-node-hover: #79c0ff;
+
+  /* misc */
+  --hr-color: #2a2b2c;
+  --input-shadow: none;
+  --input-shadow-hover: none;
+  --drag-ghost-background: #202122;
+  --embed-background: transparent;
+}
+
+/* --------------------------------------------------------------------------
+   Headings, mirroring the Xcode markup mapping
+   (H1 purple, H2 teal, H3 blue)
+   -------------------------------------------------------------------------- */
+
+.markdown-preview-view h1,
+.markdown-source-view.mod-cm6 .HyperMD-header-1,
+.cm-header-1 { color: var(--h1-color); }
+
+.markdown-preview-view h2,
+.cm-header-2 { color: var(--h2-color); }
+
+.markdown-preview-view h3,
+.cm-header-3 { color: var(--h3-color); }
+
+.markdown-preview-view h4,
+.cm-header-4 { color: var(--h4-color); }
+
+.markdown-preview-view h5,
+.cm-header-5 { color: var(--h5-color); }
+
+.markdown-preview-view h6,
+.cm-header-6 { color: var(--h6-color); }
+
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6 {
+  font-weight: 700;
+}
+
+/* --------------------------------------------------------------------------
+   Emphasis: strong pops to white, like rendered markup in Xcode
+   -------------------------------------------------------------------------- */
+
+.markdown-preview-view strong,
+.cm-strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.markdown-preview-view em,
+.cm-em {
+  color: var(--text-normal);
+  font-style: italic;
+}
+
+/* strikethrough */
+.markdown-preview-view del,
+.cm-strikethrough {
+  color: var(--text-faint);
+}
+
+/* --------------------------------------------------------------------------
+   Links, tags, inline code
+   -------------------------------------------------------------------------- */
+
+.markdown-preview-view .internal-link,
+.cm-hmd-internal-link {
+  color: var(--link-color);
+}
+
+.markdown-preview-view .internal-link:hover,
+.cm-hmd-internal-link:hover {
+  color: var(--link-color-hover);
+}
+
+.markdown-preview-view .external-link,
+.cm-hmd-external-link {
+  color: var(--link-external-color);
+}
+
+.markdown-preview-view .external-link:hover {
+  color: var(--link-external-color-hover);
+}
+
+/* unresolved links stay amber */
+.markdown-preview-view .internal-link.is-unresolved,
+.is-unresolved .cm-hmd-internal-link {
+  color: var(--link-unresolved-color);
+}
+
+.markdown-preview-view code,
+.markdown-rendered code,
+.cm-inline-code {
+  color: var(--inline-code-color);
+  background-color: var(--inline-code-background);
+}
+
+/* tags */
+.markdown-preview-view a.tag,
+.cm-hashtag {
+  color: var(--tag-color);
+  background-color: var(--tag-background);
+  border: none;
+  border-radius: 999px;
+  padding: 2px 8px;
+  text-decoration: none;
+}
+
+.markdown-preview-view a.tag:hover,
+.cm-hashtag:hover {
+  background-color: var(--tag-background-hover);
+}
+
+/* --------------------------------------------------------------------------
+   Code blocks, CodeMirror 5 + 6 token classes
+   Mapping follows the Xcode syntax table:
+     keyword  #ff7b72   string  #a5d6ff   number  #79c0ff
+     comment  #8b949e   type    #4ec9b0   function #d2a8ff
+     attr     #ffa657   macro   #48a0c7   variable #bbbebf
+   -------------------------------------------------------------------------- */
+
+.markdown-preview-view pre,
+.cm-s-obsidian div.HyperMD-codeblock {
+  background-color: var(--code-background);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock {
+  background-color: var(--code-background);
+}
+
+.cm-s-obsidian span.cm-keyword,
+.markdown-rendered pre .token.keyword { color: #ff7b72; }
+
+.cm-s-obsidian span.cm-string,
+.markdown-rendered pre .token.string { color: #a5d6ff; }
+
+.cm-s-obsidian span.cm-string-2,
+.markdown-rendered pre .token.char { color: #a5d6ff; }
+
+.cm-s-obsidian span.cm-number,
+.markdown-rendered pre .token.number { color: #79c0ff; }
+
+.cm-s-obsidian span.cm-comment,
+.markdown-rendered pre .token.comment {
+  color: #8b949e;
+  font-style: italic;
+}
+
+.cm-s-obsidian span.cm-variable,
+.markdown-rendered pre .token.variable { color: #bbbebf; }
+
+.cm-s-obsidian span.cm-variable-2,
+.markdown-rendered pre .token.property { color: #79c0ff; }
+
+.cm-s-obsidian span.cm-variable-3,
+.markdown-rendered pre .token.constant { color: #79c0ff; }
+
+.cm-s-obsidian span.cm-def { color: #d2a8ff; }
+
+.cm-s-obsidian span.cm-type,
+.cm-s-obsidian span.cm-variable-3,
+.markdown-rendered pre .token.class-name { color: #4ec9b0; }
+
+.cm-s-obsidian span.cm-property { color: #79c0ff; }
+
+.cm-s-obsidian span.cm-operator,
+.markdown-rendered pre .token.operator { color: #ff7b72; }
+
+.cm-s-obsidian span.cm-meta,
+.markdown-rendered pre .token.macro { color: #48a0c7; }
+
+.cm-s-obsidian span.cm-attribute,
+.markdown-rendered pre .token.attr { color: #ffa657; }
+
+.cm-s-obsidian span.cm-tag,
+.markdown-rendered pre .token.tag { color: #7ee787; }
+
+.cm-s-obsidian span.cm-builtin { color: #48a0c7; }
+
+.cm-s-obsidian span.cm-atom { color: #79c0ff; }
+
+.cm-s-obsidian span.cm-qualifier { color: #4ec9b0; }
+
+/* active line in editing view */
+.cm-active.cm-line,
+.cm-s-obsidian .CodeMirror-activeline-background {
+  background: #242526;
+}
+
+/* cursor */
+.cm-cursor,
+.cm-s-obsidian .CodeMirror-cursor {
+  border-left: 2px solid #bbbebf;
+}
+
+/* selection inside the editor */
+.cm-s-obsidian .CodeMirror-selected,
+.cm-editor ::selection {
+  background: #276782;
+}
+
+/* --------------------------------------------------------------------------
+   Blockquotes & horizontal rules
+   -------------------------------------------------------------------------- */
+
+.markdown-preview-view blockquote,
+.markdown-rendered blockquote {
+  border-left: 3px solid var(--blockquote-border-color);
+  color: var(--blockquote-color);
+  font-style: italic;
+}
+
+.markdown-preview-view hr {
+  border-color: var(--hr-color);
+}
+
+/* --------------------------------------------------------------------------
+   Callouts, from the diagnostics and diff palette
+     error  #f44747 bg #3a1b1b   warning #cd9731 bg #2a2a4a-ish
+     info   #6796e6            success #7ee787 bg #1b3a1b
+   -------------------------------------------------------------------------- */
+
+.callout {
+  --callout-color: 57, 148, 188;
+  --callout-border-width: 1px;
+  --callout-border-opacity: 0.35;
+  border: 1px solid var(--background-modifier-border);
+}
+
+.callout[data-callout="note"],
+.callout[data-callout="seealso"] {
+  --callout-color: 103, 150, 230; /* #6796e6 */
+  --callout-background: rgba(103, 150, 230, 0.08);
+}
+
+.callout[data-callout="info"] {
+  --callout-color: 72, 160, 199; /* #48a0c7 */
+  --callout-background: rgba(72, 160, 199, 0.08);
+}
+
+.callout[data-callout="todo"],
+.callout[data-callout="question"],
+.callout[data-callout="help"],
+.callout[data-callout="faq"] {
+  --callout-color: 201, 151, 49; /* #cd9731 */
+  --callout-background: rgba(201, 151, 49, 0.08);
+}
+
+.callout[data-callout="tip"],
+.callout[data-callout="hint"],
+.callout[data-callout="important"] {
+  --callout-color: 255, 166, 87; /* #ffa657 */
+  --callout-background: rgba(255, 166, 87, 0.08);
+}
+
+.callout[data-callout="success"],
+.callout[data-callout="check"],
+.callout[data-callout="done"] {
+  --callout-color: 126, 231, 135; /* #7ee787 */
+  --callout-background: rgba(27, 58, 27, 0.6); /* #1b3a1b */
+}
+
+.callout[data-callout="warning"],
+.callout[data-callout="caution"],
+.callout[data-callout="attention"] {
+  --callout-color: 201, 151, 49; /* #cd9731 */
+  --callout-background: rgba(201, 151, 49, 0.12);
+}
+
+.callout[data-callout="failure"],
+.callout[data-callout="fail"],
+.callout[data-callout="missing"] {
+  --callout-color: 255, 161, 152; /* #ffa198 */
+  --callout-background: rgba(58, 27, 27, 0.6); /* #3a1b1b */
+}
+
+.callout[data-callout="danger"],
+.callout[data-callout="error"],
+.callout[data-callout="bug"] {
+  --callout-color: 244, 71, 71; /* #f44747 */
+  --callout-background: rgba(58, 27, 27, 0.6); /* #3a1b1b */
+}
+
+.callout[data-callout="example"] {
+  --callout-color: 210, 168, 255; /* #d2a8ff */
+  --callout-background: rgba(42, 42, 74, 0.5); /* #2a2a4a */
+}
+
+.callout[data-callout="quote"],
+.callout[data-callout="cite"] {
+  --callout-color: 139, 148, 158; /* #8b949e */
+  --callout-background: rgba(139, 148, 158, 0.08);
+}
+
+.callout[data-callout="abstract"],
+.callout[data-callout="summary"],
+.callout[data-callout="tldr"] {
+  --callout-color: 78, 201, 176; /* #4ec9b0 */
+  --callout-background: rgba(78, 201, 176, 0.08);
+}
+
+/* --------------------------------------------------------------------------
+   Frontmatter / properties: keys teal, values by type
+   -------------------------------------------------------------------------- */
+
+.metadata-property-key .metadata-property-icon {
+  color: var(--metadata-label-text-color);
+}
+
+.metadata-property-key-input {
+  color: var(--metadata-label-text-color);
+}
+
+.metadata-property-value .metadata-tag {
+  color: var(--tag-color);
+}
+
+/* multi-value tags */
+.metadata-container .metadata-property .metadata-property-value .multi-select-pill {
+  background-color: var(--tag-background);
+  color: var(--tag-color);
+}
+
+/* frontmatter raw view (live preview) */
+.cm-hmd-frontmatter {
+  color: #8b949e;
+}
+
+.cm-s-obsidian span.cm-hmd-frontmatter.cm-def,
+.cm-s-obsidian span.cm-hmd-frontmatter.cm-property {
+  color: #4ec9b0;
+}
+
+.cm-s-obsidian span.cm-hmd-frontmatter.cm-string {
+  color: #a5d6ff;
+}
+
+.cm-s-obsidian span.cm-hmd-frontmatter.cm-number,
+.cm-s-obsidian span.cm-hmd-frontmatter.cm-atom {
+  color: #79c0ff;
+}
+
+.cm-s-obsidian span.cm-hmd-frontmatter.cm-tag {
+  color: #ffa657;
+}
+
+/* --------------------------------------------------------------------------
+   Checklists
+   -------------------------------------------------------------------------- */
+
+.markdown-preview-view .task-list-item-checkbox:checked {
+  background-color: var(--checkbox-color);
+  border-color: var(--checkbox-color);
+}
+
+.markdown-preview-view .task-list-item.is-checked {
+  color: var(--checklist-done-color);
+  text-decoration-line: line-through;
+  text-decoration-color: var(--text-faint);
+}
+
+/* --------------------------------------------------------------------------
+   Tables
+   -------------------------------------------------------------------------- */
+
+.markdown-rendered th,
+.markdown-preview-view th {
+  background-color: var(--table-header-background);
+  color: var(--table-header-color);
+  font-weight: 700;
+  border-color: var(--table-border-color);
+}
+
+.markdown-rendered td,
+.markdown-preview-view td {
+  border-color: var(--table-border-color);
+}
+
+.markdown-rendered tr:hover,
+.markdown-preview-view tr:hover {
+  background-color: var(--table-row-background-hover);
+}
+
+/* --------------------------------------------------------------------------
+   Tabs: active tab on the editor canvas, inactive on the chrome background
+   (mirrors the kitty tab colors)
+   -------------------------------------------------------------------------- */
+
+.workspace-tab-header.is-active {
+  box-shadow: inset 0 -2px 0 var(--interactive-accent);
+}
+
+.workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  color: var(--tab-text-color-focused-active);
+}
+
+/* --------------------------------------------------------------------------
+   File explorer / nav
+   -------------------------------------------------------------------------- */
+
+.nav-file-title,
+.nav-folder-title {
+  color: var(--nav-item-color);
+}
+
+.nav-file-title:hover,
+.nav-folder-title:hover {
+  background-color: var(--nav-item-background-hover);
+  color: var(--nav-item-color-hover);
+}
+
+.nav-file-title.is-active {
+  background-color: var(--nav-item-background-active);
+  color: var(--nav-item-color-active);
+}
+
+/* --------------------------------------------------------------------------
+   Graph view
+   -------------------------------------------------------------------------- */
+
+.graph-view.color-fill { color: var(--graph-node); }
+.graph-view.color-fill-unresolved { color: var(--graph-node-unresolved); }
+.graph-view.color-fill-tag { color: var(--graph-node-tag); }
+.graph-view.color-fill-attachment { color: var(--graph-node-attachment); }
+.graph-view.color-fill-focused { color: var(--graph-node-focused); }
+.graph-view.color-line { color: var(--graph-line); }
+.graph-view.color-text { color: var(--text-muted); }
+.graph-view.color-highlight { color: var(--accent); }
+.graph-view.color-circle { color: var(--graph-node-tag); }
+
+/* heading-colored nodes */
+.graph-view.color-fill-h1 { color: #d2a8ff; }
+.graph-view.color-fill-h2 { color: #4ec9b0; }
+.graph-view.color-fill-h3 { color: #79c0ff; }
+.graph-view.color-fill-h4 { color: #ffa657; }
+.graph-view.color-fill-h5 { color: #48a0c7; }
+.graph-view.color-fill-h6 { color: #8c8c8c; }
+
+/* --------------------------------------------------------------------------
+   Embedded / hover previews, menus, prompts
+   -------------------------------------------------------------------------- */
+
+.popover.hover-popover {
+  --background-primary: #202122;
+  border: 1px solid var(--background-modifier-border);
+}
+
+.menu {
+  background-color: var(--background-secondary-alt);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.menu-item:hover:not(.is-disabled) {
+  background-color: var(--background-modifier-hover);
+}
+
+.suggestion-container {
+  background-color: var(--background-secondary-alt);
+  border: 1px solid var(--background-modifier-border);
+}
+
+/* --------------------------------------------------------------------------
+   Status bar
+   -------------------------------------------------------------------------- */
+
+.status-bar {
+  background-color: var(--background-secondary);
+  border-top: 1px solid var(--background-modifier-border);
+  color: var(--text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   Scrollbars
+   -------------------------------------------------------------------------- */
+
+::-webkit-scrollbar {
+  background-color: var(--scrollbar-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb-bg);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active {
+  background-color: var(--scrollbar-active-thumb-bg);
+}
+
+/* --------------------------------------------------------------------------
+   Progress / misc accents
+   -------------------------------------------------------------------------- */
+
+input[type="checkbox"]:checked {
+  background-color: var(--interactive-accent);
+}
+
+.progress-bar-indicator {
+  background-color: var(--interactive-accent);
+}
+
+::marker {
+  color: var(--text-muted);
+}
+
+/* ensure highlighted search text stays legible on the match background */
+.markdown-preview-view mark,
+.search-result-file-matched-text {
+  background-color: var(--text-highlight-bg);
+  color: #ffffff;
+}

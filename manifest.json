@@ -1,0 +1,10 @@
+{
+  "name": "Dark 2026",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Dark Modern 2026 for Obsidian: red keywords, purple functions, teal types on a near-black #121314 canvas. Matches the dark-2026 family (Neovim, Ghostty, kitty, Xcode).",
+  "author": "dark-2026-theme",
+  "authorUrl": "https://github.com/dark-2026-theme",
+  "fundingUrl": "https://github.com/sponsors/dark-2026-theme",
+  "modes": ["dark"]
+}
