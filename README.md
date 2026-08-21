@@ -2,6 +2,10 @@
   <img src="assets/logo.svg" alt="dark-2026" width="96" />
 </p>
 
+<p align="center">
+  <img src="assets/obsidian.png" alt="dark-2026" />
+</p>
+
 # dark-2026 for Obsidian
 
 A dark theme for [Obsidian](https://obsidian.md), ported from VS Code's **Dark
