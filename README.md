@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="dark-2026" width="96" />
+  <img src="assets/logo.svg" alt="code-2026" width="96" />
 </p>
 
 <p align="center">
-  <img src="assets/obsidian.png" alt="dark-2026" />
+  <img src="assets/obsidian.png" alt="code-2026" />
 </p>
 
-# dark-2026 for Obsidian
+# code-2026 for Obsidian
 
 Dark and light themes for [Obsidian](https://obsidian.md), ported from VS Code's
 **Dark Modern 2026**: red keywords, purple functions, teal types and light-blue strings.
