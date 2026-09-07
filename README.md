@@ -8,20 +8,19 @@
 
 # dark-2026 for Obsidian
 
-A dark theme for [Obsidian](https://obsidian.md), ported from VS Code's **Dark
-Modern 2026**: red keywords, purple functions, teal types and light-blue strings on a
-near-black `#121314` canvas.
+Dark and light themes for [Obsidian](https://obsidian.md), ported from VS Code's
+**Dark Modern 2026**: red keywords, purple functions, teal types and light-blue strings.
 
-## The dark-2026 family
+## The code-2026 family
 
 | Target | Repository | |
 | --- | --- | --- |
-| Neovim | [dark-2026-theme/nvim](https://github.com/dark-2026-theme/nvim) | colorscheme plugin |
-| Ghostty | [dark-2026-theme/ghostty](https://github.com/dark-2026-theme/ghostty) | terminal theme |
-| kitty | [dark-2026-theme/kitty](https://github.com/dark-2026-theme/kitty) | terminal theme |
-| Xcode | [dark-2026-theme/xcode](https://github.com/dark-2026-theme/xcode) | editor theme |
-| Obsidian | [dark-2026-theme/obsidian](https://github.com/dark-2026-theme/obsidian) | **this repo** |
-| Yazi | [dark-2026-theme/yazi](https://github.com/dark-2026-theme/yazi) | file manager |
+| Neovim | [code-2026-theme/nvim](https://github.com/code-2026-theme/nvim) | colorscheme plugin |
+| Ghostty | [code-2026-theme/ghostty](https://github.com/code-2026-theme/ghostty) | terminal theme |
+| kitty | [code-2026-theme/kitty](https://github.com/code-2026-theme/kitty) | terminal theme |
+| Xcode | [code-2026-theme/xcode](https://github.com/code-2026-theme/xcode) | editor theme |
+| Obsidian | [code-2026-theme/obsidian](https://github.com/code-2026-theme/obsidian) | **this repo** |
+| Yazi | [code-2026-theme/yazi](https://github.com/code-2026-theme/yazi) | file manager |
 
 Every port shares one palette, so your notes, `:terminal` inside Neovim and the host
 terminal all render the same colors.
@@ -29,7 +28,8 @@ terminal all render the same colors.
 ## Install
 
 From **Settings ▸ Appearance ▸ Manage**, search for **Dark 2026**, then install and
-use it.
+use it. The theme supports both dark and light modes — Obsidian will automatically
+switch based on your appearance setting.
 
 Manual install works too. One gotcha: the folder name under `themes` must match the
 `name` in `manifest.json` exactly, spaces included, or Obsidian won't list the theme.
@@ -78,6 +78,24 @@ Callouts use the diagnostics palette (error `#f44747`, warning `#cd9731`, info
 `#6796e6`, success `#7ee787`) over diff-style tinted backgrounds. Unresolved links
 and tags are amber, frontmatter keys are teal, and the graph view, tables,
 checkboxes, scrollbars and status bar are all themed from the same palette.
+
+</details>
+
+### Light palette
+
+Background `#FFFFFF`, foreground `#202020`, selection `#C2DAF5`, search match
+`#B3D7F2`. Sidebars and the tab bar sit on `#FAFAFD`, hover and the active line on
+`#EAEAEA`. The accent is `#0069CC`, links are `#0069CC`.
+
+<details>
+<summary><b>Light syntax colors</b></summary>
+
+Headings: H1 purple `#8250df`, H2 green `#116329`, H3 blue `#0550ae`, then
+`#953800`, `#0069CC`, `#606060`. Bold pops to black.
+
+Keywords and operators red `#cf222e`, strings dark blue `#0a3069`, numbers and
+properties blue `#0550ae`, comments grey `#6e7781` in italics, types green
+`#116329`, functions purple `#8250df`, attributes orange `#953800`.
 
 </details>
 
