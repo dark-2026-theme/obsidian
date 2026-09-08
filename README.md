@@ -31,7 +31,13 @@ From **Settings ▸ Appearance ▸ Manage**, search for **Dark 2026**, then inst
 use it. The theme supports both dark and light modes — Obsidian will automatically
 switch based on your appearance setting.
 
-Manual install works too. One gotcha: the folder name under `themes` must match the
+Manual install works too. Use the install script:
+
+```sh
+./install.sh ~/path/to/vault
+```
+
+Or copy the files yourself. One gotcha: the folder name under `themes` must match the
 `name` in `manifest.json` exactly, spaces included, or Obsidian won't list the theme.
 
 ```sh
