@@ -21,6 +21,7 @@ Dark and light themes for [Obsidian](https://obsidian.md), ported from VS Code's
 | Xcode | [code-2026-theme/xcode](https://github.com/code-2026-theme/xcode) | editor theme |
 | Obsidian | [code-2026-theme/obsidian](https://github.com/code-2026-theme/obsidian) | **this repo** |
 | Yazi | [code-2026-theme/yazi](https://github.com/code-2026-theme/yazi) | file manager |
+| tmux | [code-2026-theme/tmux](https://github.com/code-2026-theme/tmux) | status line |
 
 Every port shares one palette, so your notes, `:terminal` inside Neovim and the host
 terminal all render the same colors.
